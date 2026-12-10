@@ -240,7 +240,7 @@ export default function ContactPage() {
                       </div>
                       <div className="space-y-1">
                         <h3 className="font-semibold">Email Us</h3>
-                        <p className="text-gray-600">projects@havconinfra.com <br /> havconinstrastructures@gmail.com</p>
+                        <p className="text-gray-600">projects@havconinfra.com <br /> havconinfrastructures@gmail.com</p>
                         <p className="text-sm text-gray-500">
                           We&apos;ll respond within 24 hours
                         </p>
